@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accommodation Application</title>
+</head>
+<body>
+
+    <header>
+        <h1>Campus Accommodation</h1>
+        <p>Student Hostel Application Portal</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="hostels.html">Hostels</a> |
+        <a href="application.html">Apply</a> |
+        <a href="notices.html">Notices</a> |
+        <a href="guide.html">Student Guide</a>
+    </nav>
+
+    <main>
+        <h2>Accommodation Application Form</h2>
+        <p>Fill in your details below.</p>
+
+        <form action="#" method="get">
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" required>
+                <br><br>
+
+                <label for="matric">Matriculation Number:</label>
+                <input type="text" id="matric" name="matric" required>
+                <br><br>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" required>
+                <br><br>
+
+                <label for="department">Department or Course:</label>
+                <input type="text" id="department" name="department" required>
+                <br><br>
+
+                <label for="level">Level of Study:</label>
+                <select id="level" name="level" required>
+                    <option value="">Choose level</option>
+                    <option>100 Level</option>
+                    <option>200 Level</option>
+                    <option>300 Level</option>
+                    <option>400 Level</option>
+                    <option>500 Level</option>
+                </select>
+                <br><br>
+
+                <p>Gender:</p>
+                <input type="radio" id="male" name="gender" value="Male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Accommodation Preferences</legend>
+
+                <label for="hostel">Preferred Hostel:</label>
+                <select id="hostel" name="hostel" required>
+                    <option value="">Choose hostel</option>
+                    <option>Sunrise Hostel</option>
+                    <option>Green Valley Hostel</option>
+                    <option>Peace Lodge</option>
+                    <option>Royal Student Hostel</option>
+                    <option>Golden Gate Hostel</option>
+                    <option>New Dawn Hostel</option>
+                    <option>Unity Residence</option>
+                    <option>Comfort Court</option>
+                </select>
+                <br><br>
+
+                <label for="room">Preferred Room Type:</label>
+                <select id="room" name="room" required>
+                    <option value="">Choose room type</option>
+                    <option>Single Room</option>
+                    <option>Shared Room</option>
+                    <option>Self-contained Room</option>
+                </select>
+                <br><br>
+
+                <label for="location">Preferred Location:</label>
+                <input type="text" id="location" name="location" required>
+                <br><br>
+
+                <label for="budget">Expected Budget:</label>
+                <input type="number" id="budget" name="budget" min="0" required>
+                <br><br>
+
+                <label for="movein">Moving-in Date:</label>
+                <input type="date" id="movein" name="movein" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Emergency Contact</legend>
+
+                <label for="emergencyname">Contact Name:</label>
+                <input type="text" id="emergencyname" name="emergencyname" required>
+                <br><br>
+
+                <label for="emergencyphone">Contact Phone:</label>
+                <input type="tel" id="emergencyphone" name="emergencyphone" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Additional Information</legend>
+
+                <label for="additional">Other information:</label>
+                <br>
+                <textarea id="additional" name="additional" rows="5" cols="35"></textarea>
+            </fieldset>
+
+            <br>
+            <button type="submit">Submit Application</button>
+            <button type="reset">Reset Form</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>Campus Accommodation Office</p>
+    </footer>
+
+</body>
+</html>
